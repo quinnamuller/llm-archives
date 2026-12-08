@@ -24,3 +24,7 @@ summary-only stories when they are the latest story in a category.
 
 Back in the Terminal, type: python entity_extraction.py and watch the output.
 The script waits two seconds between Groq requests to help reduce rate limits.
+
+
+### Response
+I have been maxing out my Claude every freaking day when I could have maybe just been doing this? More efficiently and more accurately. I've been trying to extract names of politicians from all of my stories to try to create an automatically updating spreadsheet that converts into a map of how often each politician is mentioned in the New York Focus' reporting. I would want to just pull the data of the people who are mentioned in the stories, with the jurisdictions of where the politicians within that list serve. This would be used to see how often the Focus is covering various jurisdictions across New York State. I'm not sure if I would want to normalize the data based on population because who's to say whether people in less densely populated areas don't deserve as much coverage as people in very densely populated areas. I think this code is the solution to all of my individual project problems.

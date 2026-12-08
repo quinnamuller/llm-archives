@@ -1,6 +1,134 @@
 [
   {
     "people": [
+      "Wes Moore",
+      "Abigail Spanberger",
+      "Muriel Bowser"
+    ],
+    "places": [
+      "Maryland",
+      "Virginia",
+      "District of Columbia",
+      "D.C."
+    ],
+    "organizations": [
+      "Washington Metropolitan Area Transit Authority",
+      "Office of Program Evaluation and Government Accountability"
+    ],
+    "infrastructure": [],
+    "laws_and_programs": [
+      "memorandum of understanding",
+      "enabling legislation",
+      "State law"
+    ],
+    "events": [],
+    "url": "https://marylandmatters.org/2026/12/08/maryland-dc-virginia-agree-to-crack-down-on-speeding-citation-and-toll-scofflaws/"
+  },
+  {
+    "people": [
+      "Amy Klobuchar",
+      "John Boozman",
+      "Glenn \u201cGT\u201d Thompson",
+      "Angie Craig",
+      "Ty Jones Cox"
+    ],
+    "places": [
+      "Washington",
+      "Maryland",
+      "Minnesota",
+      "Arkansas",
+      "Pennsylvania",
+      "United States"
+    ],
+    "organizations": [
+      "House",
+      "Senate",
+      "Senate Committee on Agriculture, Nutrition and Forestry",
+      "House Committee on Agriculture",
+      "House Freedom Caucus",
+      "Center for Budget and Policy Priorities",
+      "U.S. Department of Agriculture"
+    ],
+    "infrastructure": [],
+    "laws_and_programs": [
+      "Supplemental Nutrition Assistance Program",
+      "SNAP",
+      "2025 megabill",
+      "farm bill",
+      "one big, beautiful tax and spending cuts law",
+      "Big Beautiful Bill",
+      "Republican reconciliation law"
+    ],
+    "events": [],
+    "url": "https://marylandmatters.org/2026/12/08/repub/farm-bill-deal-would-delay-increased-state-cost-share-for-nutrition-assistance/"
+  },
+  {
+    "people": [
+      "Naomi Schaefer Riley"
+    ],
+    "places": [
+      "Maryland",
+      "Colorado"
+    ],
+    "organizations": [
+      "Maryland Matters",
+      "federal government",
+      "Colorado State University",
+      "Casey Family Programs"
+    ],
+    "infrastructure": [],
+    "laws_and_programs": [
+      "No Way to Treat a Child",
+      "kin standards"
+    ],
+    "events": [],
+    "url": "https://marylandmatters.org/2026/12/07/kin-first-is-how-maryland-keeps-kids-safe/"
+  },
+  {
+    "people": [
+      "Donald Trump",
+      "Doug Burgum",
+      "Chris Wright",
+      "Mike Johnson",
+      "Steve Scalise",
+      "John Barrasso",
+      "Shelley Moore Capito",
+      "Mike Lee",
+      "Sheldon Whitehouse",
+      "Martin Heinrich"
+    ],
+    "places": [
+      "Washington",
+      "Washington, D.C.",
+      "Louisiana",
+      "Wyoming",
+      "West Virginia",
+      "Utah",
+      "Rhode Island",
+      "New Mexico"
+    ],
+    "organizations": [
+      "U.S. Interior Department",
+      "U.S. House",
+      "Senate",
+      "Senate Environment and Public Works",
+      "Energy and Natural Resources panels",
+      "Tribal Historic Preservation Offices"
+    ],
+    "infrastructure": [],
+    "laws_and_programs": [
+      "Bipartisan American Affordability and Jobs Act",
+      "BAAJA",
+      "National Environmental Policy Act",
+      "NEPA"
+    ],
+    "events": [
+      "signing ceremony"
+    ],
+    "url": "https://marylandmatters.org/2026/12/03/repub/trump-signs-measure-to-speed-federal-environmental-reviews/"
+  },
+  {
+    "people": [
       "David Lapp",
       "Wes Moore",
       "Rhyan Lake",
@@ -43,13 +171,11 @@
     "places": [
       "Maryland",
       "Baltimore City Hall",
-      "Cook County",
-      "Illinois",
+      "Cook County, Illinois",
       "Connecticut",
       "District of Columbia",
       "Sandy Hook Elementary School",
-      "Bellevue",
-      "Washington"
+      "Bellevue, Washington"
     ],
     "organizations": [
       "U.S. Supreme Court",
@@ -249,8 +375,7 @@
     ],
     "infrastructure": [],
     "laws_and_programs": [
-      "Blueprint for Maryland\u2019s Future",
-      "fiscal 2028 budget"
+      "Blueprint for Maryland\u2019s Future"
     ],
     "events": [],
     "url": "https://marylandmatters.org/2026/11/24/specter-of-cuts-to-education-draw-ire-questions-calls-for-tax-increases/"
